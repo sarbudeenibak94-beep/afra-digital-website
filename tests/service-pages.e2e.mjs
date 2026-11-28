@@ -341,7 +341,7 @@ try {
         JSON.stringify({ heroVisual: m.heroVisual, visSize: m.visSize, visBelowCta: m.visBelowCta, ctaOnFirstScreen: m.ctaOnFirstScreen, visAnim: m.visAnim, logoBg: m.logoBg, logos: m.logos }));
       await p.eval(`document.getElementById('hamburger').focus(); true`); await p.key('Enter', 'Enter', 13); await sleep(450);
       const menu = await p.eval(`({ open: document.getElementById('hamburger').getAttribute('aria-expanded'), items: [...document.querySelectorAll('#mob-nav a')].map(a => a.textContent.trim()) })`);
-      check(`${path}: mobile menu opens by keyboard with WhatsApp, Call and "Start Your Project →"`, menu.open === 'true' && menu.items.includes('WhatsApp us') && menu.items.includes('Call +974 3002 9799') && menu.items.at(-1) === 'Start Your Project →', menu.items.join(' | '));
+      check(`${path}: mobile menu opens by keyboard with WhatsApp, Call and "Start Your Project →"`, menu.open === 'true' && menu.items.includes('WhatsApp us') && menu.items.includes('Call Qatar Business Contact') && menu.items.at(-1) === 'Start Your Project →', menu.items.join(' | '));
       let reachedCall = false;
       for (let i = 0; i < 14 && !reachedCall; i++) { await p.key('Tab', 'Tab', 9); reachedCall = await p.eval(`document.activeElement && document.activeElement.getAttribute('href') === 'tel:+97430029799'`); }
       check(`${path}: mobile menu items reachable by keyboard (focus trap)`, reachedCall);
