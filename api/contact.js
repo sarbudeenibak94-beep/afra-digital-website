@@ -127,7 +127,7 @@ function htmlPage(ok, message, reference) {
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#020617;color:#F1F5F9;font-family:system-ui,sans-serif;padding:24px}
 main{max-width:520px;text-align:center}h1{color:#F0CF5A}a{color:#F0CF5A}</style></head>
 <body><main><h1>${title}</h1><p>${body}</p>
-<p><a href="https://wa.me/97430029799">WhatsApp +974 3002 9799</a> · <a href="mailto:afradigital.hello@gmail.com">afradigital.hello@gmail.com</a></p>
+<p><a href="https://wa.me/97430029799">WhatsApp (Qatar Business Contact)</a> · <a href="mailto:afradigital.hello@gmail.com">afradigital.hello@gmail.com</a></p>
 <p><a href="/#contact">Back to AFRA DIGITAL</a></p></main></body></html>`;
 }
 

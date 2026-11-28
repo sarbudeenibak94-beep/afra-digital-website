@@ -256,7 +256,7 @@ try {
     if (w === 390) {
       await p.eval(`document.getElementById('hamburger').focus(); true`); await p.key('Enter', 'Enter', 13); await sleep(450);
       const menu = await p.eval(`({ open: document.getElementById('hamburger').getAttribute('aria-expanded'), items: [...document.querySelectorAll('#mob-nav a')].map(a => a.textContent.trim()) })`);
-      check(`${PATH}: mobile menu opens by keyboard with WhatsApp, Call and "Start Your Project →"`, menu.open === 'true' && menu.items.includes('WhatsApp us') && menu.items.includes('Call +974 3002 9799') && menu.items.at(-1) === 'Start Your Project →', menu.items.join(' | '));
+      check(`${PATH}: mobile menu opens by keyboard with WhatsApp, Call and "Start Your Project →"`, menu.open === 'true' && menu.items.includes('WhatsApp us') && menu.items.includes('Call Qatar Business Contact') && menu.items.at(-1) === 'Start Your Project →', menu.items.join(' | '));
       await p.key('Escape', 'Escape', 27); await sleep(400);
       check(`${PATH}: Escape closes the mobile menu and returns focus to the button`, await p.eval(`document.getElementById('hamburger').getAttribute('aria-expanded') === 'false' && document.activeElement.id === 'hamburger'`));
       await p.eval(`document.getElementById('hamburger').click(); true`); await sleep(400);

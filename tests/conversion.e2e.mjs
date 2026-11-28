@@ -173,7 +173,7 @@ try {
     await p.key('Enter', 'Enter', 13); await sleep(450);
     const menu = await p.eval(`[...document.querySelectorAll('#mob-nav a')].map(a => ({ t: a.textContent.trim(), href: a.getAttribute('href').split('?')[0] }))`);
     check('C6 mobile menu offers WhatsApp and Call, and "Start Your Project"',
-      menu.some(m => m.t === 'WhatsApp us' && m.href === WA_NUMBER) && menu.some(m => m.t === 'Call +974 3002 9799' && m.href === 'tel:+97430029799') && menu[menu.length - 1].t === 'Start Your Project →', menu.map(m => m.t).join(' | '));
+      menu.some(m => m.t === 'WhatsApp us' && m.href === WA_NUMBER) && menu.some(m => m.t === 'Call Qatar Business Contact' && m.href === 'tel:+97430029799') && menu[menu.length - 1].t === 'Start Your Project →', menu.map(m => m.t).join(' | '));
     let reachedCall = false;
     for (let i = 0; i < 14 && !reachedCall; i++) { await p.key('Tab', 'Tab', 9); reachedCall = await p.eval(`document.activeElement && document.activeElement.getAttribute('href') === 'tel:+97430029799'`); }
     check('C6 new menu items are reachable by keyboard (focus trap intact)', reachedCall);
